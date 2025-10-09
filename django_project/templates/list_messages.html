@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Messages</h2>
+  {% if messages %}
+    <ul>
+      {% for m in messages %}
+        <li>[{{ m.id }}] {{ m.text }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No messages yet. Add some via the <a href="/admin/">admin</a>.</p>
+  {% endif %}
+{% endblock %}

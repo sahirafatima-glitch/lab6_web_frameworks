@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title|default:"Django Demo" }}</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 2rem; }
+      .container { max-width: 700px; margin: 0 auto; }
+      .card { border: 1px solid #ddd; padding: 1rem; border-radius: 8px; }
+      a { text-decoration: none; }
+      nav a { margin-right: .5rem; }
+      footer { margin-top: 2rem; color: #666; font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/messages/">Messages</a>
+        <a href="/greet/Student/">Sample Greet</a>
+        <a href="/admin/">Admin</a>
+      </nav>
+      <main class="card">
+        {% block content %}{% endblock %}
+      </main>
+      <footer>
+        <p>Lab 6 • Django & Flask</p>
+      </footer>
+    </div>
+  </body>
+</html>
